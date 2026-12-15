@@ -1,7 +1,10 @@
-github.com/qtnya/wall
-
+<div align="center">
+ 
+<h1>qtnya/wall</h1>
+ 
 | n | y | a |
 |:-:|:-:|:-:|
+| | |
 | <img src="i/0j2z85.png" width="260"> | <img src="i/0nvlan.png" width="260"> | <img src="i/1y1aq6.png" width="260"> |
 | <img src="i/228s10.png" width="260"> | <img src="i/3se8w3.jpg" width="260"> | <img src="i/4b7r3s.jpg" width="260"> |
 | <img src="i/4x7e7o.jpg" width="260"> | <img src="i/53ct1o.webp" width="260"> | <img src="i/57e6aq.png" width="260"> |
@@ -27,3 +30,8 @@ github.com/qtnya/wall
 | <img src="i/xd4u1x.png" width="260"> | <img src="i/xejuzu.png" width="260"> | <img src="i/xox86z.png" width="260"> |
 | <img src="i/xryh1h.jpg" width="260"> | <img src="i/xtya32.jpg" width="260"> | <img src="i/ymdcul.jpg" width="260"> |
 | <img src="i/zp8oqo.png" width="260"> | <img src="i/zxd770.jpg" width="260"> |  |
+| | |
+| n | y | a |
+ 
+</div>
+ 
