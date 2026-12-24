@@ -1,6 +1,6 @@
 <div align="center">
  
-<h1>qtnya/wall</h1>
+<h1>lcnya/wall</h1>
  
 | n | y | a |
 |:-:|:-:|:-:|
