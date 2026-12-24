@@ -1,0 +1,10 @@
+<h6>source of walls yay</h6>
+
+- https://wallhaven.cc
+- https://ca.pinterest.com
+- https://github.com/cqley/wallpaper/blob/main/credits.txt
+  │
+  ├── https://github.com/uint23/uint23 
+  ├── https://gitlab.com/murog/wallpapers 
+  ├── https://git.divine.gift/adok/wallpaper-collection
+  └── https://wallhaven.cc
